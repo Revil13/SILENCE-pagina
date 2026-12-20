@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>Producto — SILENCE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/productos.js" defer></script>
+  <script src="js/producto.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="logo" href="index.html" aria-label="SILENCE, inicio"><img data-logo alt="SILENCE"></a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">MENÚ <span aria-hidden="true">+</span></button>
+    <nav class="site-nav" id="nav" aria-label="Navegación principal">
+      <a href="index.html">INICIO</a><a href="index.html#tenis">TENIS</a><a href="index.html#zapatos">ZAPATOS</a><a href="index.html#sandalias">SANDALIAS</a>
+    </nav>
+    <a class="header-link" href="index.html">← IR AL INICIO</a>
+  </header>
+
+  <main id="product-main">
+    <div class="product-shell section-padding" id="product-content" hidden>
+      <div class="breadcrumb">
+        <a class="back-category-button" id="back-category" href="index.html#categorias">← VOLVER A LA CATEGORÍA</a>
+        <span class="breadcrumb-path">
+          <a href="index.html" aria-label="Regresar a inicio">INICIO</a><span aria-hidden="true">/</span>
+          <span id="breadcrumb-name"></span>
+        </span>
+      </div>
+      <div class="product-layout">
+        <section class="gallery" aria-label="Fotografías del producto">
+          <div class="gallery-main media"><img id="main-photo" alt=""></div>
+          <div class="gallery-thumbs" id="gallery-thumbs"></div>
+        </section>
+        <section class="product-info" aria-labelledby="product-title">
+          <p class="eyebrow accent" id="product-category"></p>
+          <h1 id="product-title"></h1>
+          <p class="product-price" id="product-price"></p>
+          <p class="product-description" id="product-description"></p>
+          <div class="size-selector">
+            <h2 class="eyebrow" id="size-title">TALLAS / MX</h2>
+            <div class="sizes" id="sizes" role="group" aria-labelledby="size-title"></div>
+          </div>
+          <button class="reserve-button" type="button" disabled title="Botón de muestra, sin reserva real">+ RESERVAR CALZADO</button>
+          <div class="product-return">
+            <a id="back-bottom" href="index.html#categorias">← REGRESAR A LA CATEGORÍA</a>
+            <a href="index.html">IR AL INICIO ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
+    <section class="materials section-padding" id="materials" hidden>
+      <div><p class="eyebrow">MATERIALES / 01</p><h2>HECHOS PARA<br>MOVERTE.</h2></div>
+      <p id="material-copy"></p>
+    </section>
+    <section class="related-section section-padding" id="related-section" aria-labelledby="related-title" hidden>
+      <div class="section-heading"><div><p class="eyebrow muted">PRODUCTOS RELACIONADOS</p><h2 id="related-title">TAMBIÉN EN MOVIMIENTO</h2></div></div>
+      <div class="related-grid" id="related-grid"></div>
+    </section>
+    <section class="not-found section-padding" id="not-found" hidden>
+      <h1>PRODUCTO NO ENCONTRADO.</h1>
+      <a class="action-link" href="index.html">← VOLVER AL CATÁLOGO</a>
+    </section>
+    <noscript><p class="section-padding">Activa JavaScript para consultar el producto. <a href="index.html">Volver al inicio.</a></p></noscript>
+  </main>
+
+  <footer class="site-footer section-padding">
+    <a class="footer-wordmark" href="index.html">SILENCE</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="index.html">INICIO</a><a href="index.html#tenis">TENIS</a><a href="index.html#zapatos">ZAPATOS</a><a href="index.html#sandalias">SANDALIAS</a><a href="index.html#nosotros">NOSOTROS</a>
+    </nav>
+    <p class="footer-note">SILENCE / PROYECTO DE CATÁLOGO</p>
+  </footer>
+</body>
+</html>

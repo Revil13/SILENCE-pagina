@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>SILENCE — Elige tu propio paso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/productos.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="logo" href="index.html" aria-label="SILENCE, inicio">
+      <img data-logo alt="SILENCE">
+    </a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false">MENÚ <span aria-hidden="true">+</span></button>
+    <nav class="site-nav" id="nav" aria-label="Navegación principal">
+      <a href="#inicio">INICIO</a>
+      <a href="#tenis">TENIS</a>
+      <a href="#zapatos">ZAPATOS</a>
+      <a href="#sandalias">SANDALIAS</a>
+      <a href="#nosotros">NOSOTROS</a>
+    </nav>
+    <a class="header-link" href="#categorias">CATÁLOGO ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow accent">CALZADO PARA CADA DÍA / MX</p>
+        <h1 id="hero-title">SILENCE</h1>
+        <p class="hero-headline">ELIGE TU<br>PROPIO PASO.</p>
+        <p class="hero-description">Calzado para diferentes estilos<br>y momentos cotidianos.</p>
+        <a class="hero-link" href="#categorias">EXPLORAR CATÁLOGO <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-visual media">
+        <img data-image="assets/images/hero/portada.webp" alt="Calzado destacado de SILENCE">
+        <span class="media-overlay">CALZADO EN MOVIMIENTO</span>
+        <span class="hero-number" aria-hidden="true">01</span>
+      </div>
+    </section>
+
+    <section class="category-section section-padding" id="categorias" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <h2 id="categories-title">TRES FORMAS<br>DE AVANZAR.</h2>
+        <span class="eyebrow muted">ELIGE TU TERRENO.</span>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#tenis">
+          <div class="category-image media">
+            <img data-image="assets/images/categorias/categoria-tenis.webp" alt="Tenis">
+          </div>
+          <div class="category-name"><span aria-hidden="true">02</span><h3>TENIS</h3><span class="category-arrow" aria-hidden="true">↘</span></div>
+          <span class="small-link">EXPLORAR</span>
+        </a>
+        <a class="category-card category-card-dark" href="#zapatos">
+          <div class="category-image media">
+            <img data-image="assets/images/categorias/categoria-zapatos.webp" alt="Zapatos">
+          </div>
+          <div class="category-name"><span aria-hidden="true">03</span><h3>ZAPATOS</h3><span class="category-arrow" aria-hidden="true">↘</span></div>
+          <span class="small-link">EXPLORAR</span>
+        </a>
+        <a class="category-card" href="#sandalias">
+          <div class="category-image media">
+            <img data-image="assets/images/categorias/categoria-sandalias.webp" alt="Sandalias">
+          </div>
+          <div class="category-name"><span aria-hidden="true">04</span><h3>SANDALIAS</h3><span class="category-arrow" aria-hidden="true">↘</span></div>
+          <span class="small-link">EXPLORAR</span>
+        </a>
+      </div>
+    </section>
+
+    <div id="catalogo"></div>
+    <noscript><p class="section-padding">Activa JavaScript para consultar el catálogo.</p></noscript>
+
+    <section class="about-section section-padding" id="nosotros" aria-labelledby="about-title">
+      <div>
+        <p class="eyebrow">SILENCE / SOBRE NOSOTROS</p>
+        <h2 id="about-title">UNA EXTENSIÓN<br>DE SILENCIO.</h2>
+      </div>
+      <div class="about-copy">
+        <p>SILENCE nace como una extensión de Silencio. Una nueva forma de explorar nuestra identidad creativa a través del calzado.</p>
+        <div class="about-image media" hidden>
+          <img data-image="assets/images/nosotros/nosotros.webp" alt="Imagen de la marca SILENCE" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-padding">
+    <a class="footer-wordmark" href="#inicio">SILENCE</a>
+    <nav aria-label="Navegación del pie de página">
+      <a href="#inicio">INICIO</a><a href="#tenis">TENIS</a><a href="#zapatos">ZAPATOS</a><a href="#sandalias">SANDALIAS</a><a href="#nosotros">NOSOTROS</a>
+    </nav>
+    <p class="footer-note">SILENCE / PROYECTO DE CATÁLOGO</p>
+  </footer>
+</body>
+</html>
